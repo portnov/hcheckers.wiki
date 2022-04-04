@@ -22,3 +22,13 @@ This tab contains the following parameters:
 * **Show possible moves**. If checked, 1) fields with pieces that can be moves will be slightly highlighted (with colored border); 2) when you click on a piece which can be moved, half-transparent images of the piece will be displayed on fields where you can move the selected piece to.
 * **Theme**. This defines visual theme to be used. The theme can define many visual aspects of the board, as well as sounds to be used. See [Themes](https://github.com/portnov/hcheckers/wiki/Themes) page for the list of supported themes.
 * **Enable sounds**. If checked, HCheckers client will play sounds on each move (there are different sounds for quiet move and for capture).
+
+## AI Presets tab
+
+This tab contains presets of HCheckers AI configuration. The tab consists of two areas:
+
+![Screenshot_20220405_004301](https://user-images.githubusercontent.com/284644/161619863-5a0a5aff-75c5-425a-b515-d501fba0d877.png)
+
+In the left area, there is a list of all defined presets. There are buttons at the top to add a new preset, duplicate existing preset, or remove preset.
+
+In the right area, parameters of the selected preset are configured. Please refer to [AI Settings](https://github.com/portnov/hcheckers/wiki/AI-Settings) page for description of parameters.
