@@ -12,3 +12,12 @@ This tab contains the following parameters:
 * **Proxy usage**. This defines whether HCheckers client will use HTTP proxy to access the server. The available options are: "Use system settings", "Do not use proxy", "Manual configuration". The default option is "Use system settings".
 * **Proxy**. URL of HTTP proxy to be used. This parameter is available and mandatory, if **Proxy usage** parameter is set to "Manual configuration". Example: `http://user:password@proxy.example.com:3128`.
 * **Logging level**. This defines the severity of events, which should be written to HCheckers client application log. Available options are Debug, Information, Warning and Error. The default option is Information. You may want to set this to Debug if you wish to see more detailed logging.
+
+## View Settings tab
+
+This tab contains the following parameters:
+
+* **Show fields notation on board**. If checked, the notation of each field will be displayed directly on the board.
+* **Show board borders with notation**. If checked, borders will be shown around the board, with notation labels on them (similar to real-world checkers boards).
+* **Theme**. This defines visual theme to be used. The theme can define many visual aspects of the board, as well as sounds to be used.
+* **Enable sounds**. If checked, HCheckers client will play sounds on each move (there are different sounds for quiet move and for capture).
