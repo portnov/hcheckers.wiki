@@ -15,3 +15,12 @@ This page contains screenshots of all supported themes, for the reference.
 ## SVG Classic
 
 ![svg-classic](https://user-images.githubusercontent.com/284644/161617188-f734a26c-f3c3-499f-b521-9acd88d0e677.png)
+
+## Wood Vector
+
+![wood-vector](https://user-images.githubusercontent.com/284644/161617372-7279f476-7704-4828-a438-46a91bb402da.png)
+
+## Printed Chart
+
+![printed-chart](https://user-images.githubusercontent.com/284644/161617725-af0972ae-a2b2-44ae-b994-e20bb556adad.png)
+
