@@ -19,5 +19,5 @@ This tab contains the following parameters:
 
 * **Show fields notation on board**. If checked, the notation of each field will be displayed directly on the board.
 * **Show board borders with notation**. If checked, borders will be shown around the board, with notation labels on them (similar to real-world checkers boards).
-* **Theme**. This defines visual theme to be used. The theme can define many visual aspects of the board, as well as sounds to be used.
+* **Theme**. This defines visual theme to be used. The theme can define many visual aspects of the board, as well as sounds to be used. See [Themes](https://github.com/portnov/hcheckers/wiki/Themes) page for the list of supported themes.
 * **Enable sounds**. If checked, HCheckers client will play sounds on each move (there are different sounds for quiet move and for capture).
