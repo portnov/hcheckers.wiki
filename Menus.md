@@ -11,4 +11,19 @@ This page describes menus of HCheckers client application.
 * **Ask AI for advice**. This command is available when it is your turn, and you are playing against AI. This allows you to ask AI to think for you and give you an advice. The best moves will be displayed with colored arrows on the board. Colored arrows will disappear once you will make a move.
 * **Offer a draw**. Send a draw offer to the other side. In case when there is a human player on another side, he will see a popup dialog asking whether he wishes to accept the draw. In case of AI player, it will react according to it's settings.
 * **Capitulate**. Capitulate - explicitly loose the game.
+* **Start game**. This command is available only in manual position setup mode. It confirms current setup and starts the game.
 * **Settings**. Open [Settings](https://github.com/portnov/hcheckers/wiki/Preferences) dialog.
+
+## Position menu
+
+Options of this menu are used (and available) only in manual initial position setup mode.
+
+* **Put white piece**.
+* **Put black piece**.
+* **Remove piece**.
+
+## View menu
+
+* **Flip board** (toggle). This turns the displayed board 180 degrees. This does not affect any game logic, only display. This can be useful if you wish to look at the position from another side.
+* **History** (toggle). This toggles display of the History docker.
+* **Log** (toggle). This toggles display of the Log docker.
