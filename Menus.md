@@ -2,13 +2,13 @@ This page describes menus of HCheckers client application.
 
 ## Game menu
 
-* **New Game**
-* **Open Game**
-* **Save position**
-* **Save chart as image**
-* **Undo**
-* **Ask AI to stop thinking**
-* **Ask AI for advice**
-* **Offer a draw**
-* **Capitulate**
-* **Settings**. Open Settings dialog.
+* **New Game**. Open ["new game"](https://github.com/portnov/hcheckers/wiki/New-Game) dialog to start a new game from scratch. Current game state will be discarded.
+* **Open Game**. Open ["new game"](https://github.com/portnov/hcheckers/wiki/New-Game) dialog to start a new game, by loading initial position from PDN or FEN file.
+* **Save position**. Save current game state to FEN or PDN file.
+* **Save chart as image**. Save currently displayed board to a PNG file.
+* **Undo**. Undo the last move.
+* **Ask AI to stop thinking**. This command is available when AI is thinking. If AI is thinking too long, you can ask it to stop thinking. AI will make the best move it thought of so far - it will be probably worse than one which AI would make if you let it think more.
+* **Ask AI for advice**. This command is available when it is your turn, and you are playing against AI. This allows you to ask AI to think for you and give you an advice. The best moves will be displayed with colored arrows on the board. Colored arrows will disappear once you will make a move.
+* **Offer a draw**. Send a draw offer to the other side. In case when there is a human player on another side, he will see a popup dialog asking whether he wishes to accept the draw. In case of AI player, it will react according to it's settings.
+* **Capitulate**. Capitulate - explicitly loose the game.
+* **Settings**. Open [Settings](https://github.com/portnov/hcheckers/wiki/Preferences) dialog.
