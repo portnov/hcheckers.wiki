@@ -1,4 +1,5 @@
 This page describes the "New game" dialog, which is used both for creating new game from scratch and creating one based on position saved earlier.
+This dialog is shown when you call "new game" or "open game" commands; this dialog is also shown first when you are running the HCheckers client.
 
 Since HCheckers is a server-based game, there is no clear concept of "Opening saved game". In any case, when you are starting a new game session, there is a new game created. The only difference is initial position: either the default initial position will be used, or initial position will be loaded from file.
 
@@ -24,3 +25,5 @@ The dialog contains the following options:
 * **Games list**. This is shown only when you are joining to existing game, or when you are loading initial board from a previous game. The table contains a list of all game sessions which exist on the server.
 
 In the left lower corner of this dialog, there is a button to open the [preferences](https://github.com/portnov/hcheckers/wiki/Preferences) dialog.
+
+When this dialog is shown at HCheckers client startup, it also contains an "Exit" button, allowing you to exit HCheckers without actually starting a game.
