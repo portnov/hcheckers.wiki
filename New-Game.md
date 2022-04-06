@@ -17,9 +17,9 @@ The dialog contains the following options:
 * **Initial board type**. This defines the position you will start the game from. The available options are:
 ** **Use default initial position**. Initial position defined by selected rules will be used.
 ** **Manual initial position setup**. HCheckers client will allow you to place pieces manually before starting the game. Refer to [this page](https://github.com/portnov/hcheckers/wiki/Initial-Position-Setup) for description of the process.
-** **Use initial board of previous game**.
-** **Load initial board from FEN file**.
-** **Load initial board from PDN file**.
+  * **Use initial board of previous game**.
+  * **Load initial board from FEN file**.
+  * **Load initial board from PDN file**.
 * **Select file**. This field is available and mandatory when loading the initial position from PDN or FEN file.
 * **AI**. This defines AI settings preset, which will be used for this game. The list of presets is configured in the [preferences](https://github.com/portnov/hcheckers/wiki/Preferences) dialog. This option is available only when starting a game against computer.
 * **Games list**. This is shown only when you are joining to existing game, or when you are loading initial board from a previous game. The table contains a list of all game sessions which exist on the server.
