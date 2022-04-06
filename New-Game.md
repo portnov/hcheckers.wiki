@@ -8,15 +8,15 @@ Since HCheckers is a server-based game, there is no clear concept of "Opening sa
 The dialog contains the following options:
 
 * **Action**. The available actions are:
-** **Start a game against computer**. This option is the default one.
-** **Start a game against human**. This will create a game on server, and you will join it as the first player. The game will actually begin when another player will join the game.
-** **Join a game against human**. This allows you to join the game, which was already created on the server, and which is currently waiting for the second player.
+  * **Start a game against computer**. This option is the default one.
+  * **Start a game against human**. This will create a game on server, and you will join it as the first player. The game will actually begin when another player will join the game.
+  * **Join a game against human**. This allows you to join the game, which was already created on the server, and which is currently waiting for the second player.
 * **Rules**. Game rules to play by. The supported rules are listed at the [Rules](https://github.com/portnov/hcheckers/wiki/Rules) page. This option is not available when you are joining to existing game, or when you are loading the game from PDN file.
 * **User name**. The name of user, under which you will be known to HCheckers server within this game. By default, the current user name from operating system is used, but you can pick another one.
 * **User plays**. This defines the color of your pieces. Note that different checkers rules define different order of the first move. In particular, in English checkers, black move first, while in other white move first. This option is not available when joining to existing game.
 * **Initial board type**. This defines the position you will start the game from. The available options are:
-** **Use default initial position**. Initial position defined by selected rules will be used.
-** **Manual initial position setup**. HCheckers client will allow you to place pieces manually before starting the game. Refer to [this page](https://github.com/portnov/hcheckers/wiki/Initial-Position-Setup) for description of the process.
+  * **Use default initial position**. Initial position defined by selected rules will be used.
+  * **Manual initial position setup**. HCheckers client will allow you to place pieces manually before starting the game. Refer to [this page](https://github.com/portnov/hcheckers/wiki/Initial-Position-Setup) for description of the process.
   * **Use initial board of previous game**.
   * **Load initial board from FEN file**.
   * **Load initial board from PDN file**.
