@@ -1,5 +1,7 @@
 Welcome to the hcheckers wiki!
 
+# Architecture
+
 HCheckers has client-server architecture. The server (`hcheckersd`) works as a game server, allowing several game sessions to happen at the same time. Client application (`hcheckersc.py`) displays the board and lets the user interact with the server. From user's perspective, the client application is the program itself. But in fact, all "interesting things", such as game rules and AI, are in the server, and client application is merely an interface.
 
 # HCheckers client application
