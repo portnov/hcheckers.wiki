@@ -16,7 +16,7 @@ The dialog contains the following options:
 * **User plays**. This defines the color of your pieces. Note that different checkers rules define different order of the first move. In particular, in English checkers, black move first, while in other white move first. This option is not available when joining to existing game.
 * **Initial board type**. This defines the position you will start the game from. The available options are:
 ** **Use default initial position**. Initial position defined by selected rules will be used.
-** **Manual initial position setup**. HCheckers client will allow you to place pieces manually before starting the game.
+** **Manual initial position setup**. HCheckers client will allow you to place pieces manually before starting the game. Refer to [this page](https://github.com/portnov/hcheckers/wiki/Initial-Position-Setup) for description of the process.
 ** **Use initial board of previous game**.
 ** **Load initial board from FEN file**.
 ** **Load initial board from PDN file**.
