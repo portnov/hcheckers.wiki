@@ -1,6 +1,10 @@
 Welcome to the hcheckers wiki!
 
-# HCheckers client main window
+HCheckers has client-server architecture. The server (`hcheckersd`) works as a game server, allowing several game sessions to happen at the same time. Client application (`hcheckersc.py`) displays the board and lets the user interact with the server. From user's perspective, the client application is the program itself. But in fact, all "interesting things", such as game rules and AI, are in the server, and client application is merely an interface.
+
+# HCheckers client application
+
+## Main window
 
 ![Screenshot_20220405_204205](https://user-images.githubusercontent.com/284644/161792729-86179cc3-974f-4311-9136-1350f1bb8299.png)
 
@@ -14,3 +18,7 @@ The main window contains the following parts:
 * Optional [History](https://github.com/portnov/hcheckers/wiki/History) docker. By default it is not shown.
 * Optional Log docker.
 * Status bar. It shows current game status, used game rules, and the name of used AI preset (if any).
+
+# HCheckers Server application
+
+HCheckers server can be run with `hcheckersd` command. 
