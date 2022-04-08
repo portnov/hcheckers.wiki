@@ -7,6 +7,8 @@ All parameters defining "thinking depth" are configured in "half-steps". One ste
 
 AI settings are configured in the [Settings](https://github.com/portnov/hcheckers/wiki/Preferences) dialog. Different sets of settings are stored as named presets. The user can select AI preset to play with in the ["new game"](https://github.com/portnov/hcheckers/wiki/New-Game) dialog.
 
+![Screenshot_20220405_004301](https://user-images.githubusercontent.com/284644/161619863-5a0a5aff-75c5-425a-b515-d501fba0d877.png)
+
 AI preset editor under **AI Presets** tab of the Settings dialog consists of several tabs.
 
 At the bottom of the dialog, there are **Save...** and **Load...** buttons, allowing to save AI preset configuration to JSON file, or load it from JSON file.
