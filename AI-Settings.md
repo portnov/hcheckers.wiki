@@ -28,3 +28,22 @@ AI preset editor under **AI Presets** tab of the Settings dialog consists of sev
   * Always accept
   * Always decline
   * Accept if AI is loosing
+
+## Board evaluation tab
+
+Parameters on this tab define coefficients, used by AI to decide, how much different aspects of current position affect on "board score", i.e. how important these aspects are.
+
+* **Mobility**. Coefficient for player mobility, i.e. the number of moves possible for the player. I.e., this defines how important it is to have as many moves as possible.
+* **Back row**. Coefficient for having the home row (first horizontal for white) filled with your pieces - so the other player could not make a king.
+* **Center**. Coefficient for having your pieces near the center of the board.
+* **Opposite side**. Coefficient for having your pieces near opposite side of the board.
+* **Backed**. This defines how important it is to have your pieces backed (so that they could not be captured).
+* **Asymetry**. This defines how bad it is to have your pieces distributed asymetrically on the board (for example having much more pieces on the left half than on the right). Apart from other parameters, this usually should have negative value: zero means it is not important, `-100` means it is very bad. `+100` means it is actually good.
+* **Pre-king**. Coefficient for having pieces in one step from becoming kings.
+* **King**. Weight of king, compared to usual men. Usually this should be something like 3. For rules like turkish, where a king is super-mighty, you may want to set this to 5 or 7.
+* **Attacked man**. This defines how bad it is to have your man under attack (in one step from being captured).
+* **Attacked king**. This defines how bad it is to have your king under attack (in one step from being captured).
+
+## Extra options tab
+
+This tab contains a text entry field. It can be used to define some AI parameters, which are supported by AI, but for some reason were not supported (yet) as separate parameters in the GUI. Parameters are defined in JSON format.
