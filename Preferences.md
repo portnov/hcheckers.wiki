@@ -1,5 +1,7 @@
 HCheckers preferences are configured in the dialog, which can be called from the menu Game -> Settings, or via the small Settings button in the left bottom corner of "New Game" dialog.
 
+Settings are stored in the `~/.config/hcheckers/hcheckers.conf` file.
+
 The dialog consists of several tabs.
 
 ## General tab
