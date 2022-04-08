@@ -9,6 +9,8 @@ AI settings are configured in the [Settings](https://github.com/portnov/hchecker
 
 AI preset editor under **AI Presets** tab of the Settings dialog consists of several tabs.
 
+At the bottom of the dialog, there are **Save...** and **Load...** buttons, allowing to save AI preset configuration to JSON file, or load it from JSON file.
+
 ## General tab
 
 * **Title**. The name of preset. Mandatory parameter.
