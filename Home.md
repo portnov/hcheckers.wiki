@@ -32,3 +32,15 @@ HCheckers server can be run with `hcheckersd` command. Use `hcheckersd --help` t
 * `--metrics=on|off`. If enabled, the server will listen at additional HTTP port (8000 by default). At this port, there will be a web-page displaying current performance metrics of the server.
 
 Use `+RTS options` after all HCheckers parameters to specify options for GHC Runtime, such as amount of heap to be used; for example, `hcheckersd --local=on +RTS -H1G`. Use `hcheckersd +RTS -?` to display help about Runtime options.
+
+## Configuration file
+
+HCheckers server configuration file is defined in YAML format. The usable options are:
+
+* `host`: Host name to listen on. `localhost` by default.
+* `port`: TCP port to listen on. `8864` by default.
+* `local`: enable "local mode" (see above) by default. Disabled by default.
+* `enable_metrics`: enable metrics by default. Metrics are disabled by default.
+* `log_level`: minimum severity of events to be written to log file. The available options are `debug`, `trace`, `info`, `warning`, `error`, `fatal` and `disable` (to disable logging at all). The default is `info`.
+* `log_path`: path to the log file. By default, `hcheckers.log` in the current directory is used.
+* `ai/threads`: maximum number of parallel threads to be used by AI for thinking. 4 by default. This usually should be approximately equal to the number of available CPU cores for maximum performance, or less, if you want to use your CPU for other tasks.
