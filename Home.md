@@ -23,4 +23,12 @@ The main window contains the following parts:
 
 # HCheckers Server application
 
-HCheckers server can be run with `hcheckersd` command. 
+## Command line
+
+HCheckers server can be run with `hcheckersd` command. Use `hcheckersd --help` to show description of all possible command-line options. The most usable of them are:
+
+* `-c`, `--config PATH`. Use another configuration file instead of `~/.config/hcheckers/server.yaml`.
+* `-L` `--local=on|off`. If enabled, the server will be running in "local" mode. In this mode, the server can be shut down by the command from client application, when client application is closed. This mode is usable when running client and server on one machine, without intention to use server as game server.
+* `--metrics=on|off`. If enabled, the server will listen at additional HTTP port (8000 by default). At this port, there will be a web-page displaying current performance metrics of the server.
+
+Use `+RTS options` after all HCheckers parameters to specify options for GHC Runtime, such as amount of heap to be used; for example, `hcheckersd --local=on +RTS -H1G`. Use `hcheckersd +RTS -?` to display help about Runtime options.
