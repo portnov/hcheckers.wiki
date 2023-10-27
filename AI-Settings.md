@@ -42,7 +42,7 @@ Note that HCheckers AI calculates "board score" as two numbers: numeric score an
 * **Mobility**. Coefficient for player mobility, i.e. the number of moves possible for the player. I.e., this defines how important it is to have as many moves as possible.
 * **Back row**. Coefficient for having the home row (first horizontal for white) filled with your pieces - so the other player could not make a king.
 * **Center**. Coefficient for having your pieces near the center of the board.
-* **Board**. Coefficient for having your pieces at the left or right border of the board. Usually this coefficient is negative.
+* **Border**. Coefficient for having your pieces at the left or right border of the board. Usually this coefficient is negative, because it is bad to have pieces at the border. But in some rules, like frisian, it may be not so bad.
 * **Opposite side**. Coefficient for having your pieces near opposite side of the board.
 * **Backed**. This defines how important it is to have your pieces backed (so that they could not be captured).
 * **Asymetry**. This defines how bad it is to have your pieces distributed asymetrically on the board (for example having much more pieces on the left half than on the right). Apart from other parameters, this usually should have negative value: zero means it is not important, `-100` means it is very bad. `+100` means it is actually good.
