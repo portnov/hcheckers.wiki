@@ -37,14 +37,18 @@ At the bottom of the dialog, there are **Save...** and **Load...** buttons, allo
 
 Parameters on this tab define coefficients, used by AI to decide, how much different aspects of current position affect on "board score", i.e. how important these aspects are.
 
+Note that HCheckers AI calculates "board score" as two numbers: numeric score and positional score. Numeric score corresponds to the number of player's pieces that are present on board; each king is usually counted as several men (see "King" parameter below). Positional score describes how good the pieces are positioned on board. HCheckers compares positional scores of different positions only when numeric score is equal; i.e. if one player has 5 pieces and another has 3, HCheckers decides that the first player has advantage, and no matter how exactly the pieces are placed on board. And only if both players have equal number of pieces, then HCheckers looks whose pieces are better placed.
+
 * **Mobility**. Coefficient for player mobility, i.e. the number of moves possible for the player. I.e., this defines how important it is to have as many moves as possible.
 * **Back row**. Coefficient for having the home row (first horizontal for white) filled with your pieces - so the other player could not make a king.
 * **Center**. Coefficient for having your pieces near the center of the board.
+* **Board**. Coefficient for having your pieces at the left or right border of the board. Usually this coefficient is negative.
 * **Opposite side**. Coefficient for having your pieces near opposite side of the board.
 * **Backed**. This defines how important it is to have your pieces backed (so that they could not be captured).
 * **Asymetry**. This defines how bad it is to have your pieces distributed asymetrically on the board (for example having much more pieces on the left half than on the right). Apart from other parameters, this usually should have negative value: zero means it is not important, `-100` means it is very bad. `+100` means it is actually good.
 * **Pre-king**. Coefficient for having pieces in one step from becoming kings.
-* **King**. Weight of king, compared to usual men. Usually this should be something like 3. For rules like turkish, where a king is super-mighty, you may want to set this to 5 or 7.
+* **King**. Weight of king, compared to usual men. Usually this should be something like 3: this will define that AI will be ready to sacrifice 3 men for 1 king. For rules like turkish, where a king is super-mighty, you may want to set this to 5 or 7. Or, on the other side, you may want AI to not sacrifice any men for kings; then you should set 1 here.
+* **King positional weight**. Weight of the king, when it is considered as part of positional score. By default this is 0, because kings are already counted in numeric score. But if you set "King" parameter, for example, to 1, you may want to set something like 100 or 500 here, so that AI will prefer positions where he has kings, among all positions with equal number of pieces.
 * **Attacked man**. This defines how bad it is to have your man under attack (in one step from being captured).
 * **Attacked king**. This defines how bad it is to have your king under attack (in one step from being captured).
 
