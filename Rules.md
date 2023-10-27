@@ -11,3 +11,5 @@ This page contains a list of supported checkers rules, with links to their descr
 * [Czhech draughts](https://en.wikipedia.org/wiki/Czech_draughts)
 * [Turkish draughts](https://en.wikipedia.org/wiki/Turkish_draughts) - orthogonal checkers, i.e. pieces are moved along horizontals and verticals, not diagonals.
 * [Armenian draughts (Tama)](https://en.wikipedia.org/wiki/Armenian_draughts) - here pieces can be moved along diagonals (forward only) as well as along horizontals and verticals.
+* [Frisian draughts](https://en.wikipedia.org/wiki/Frisian_draughts) - somewhat similar to international, but with other rules for capturing, which makes it a very different game.
+* Killer draughts. This is almost the same as international draughts (on 10x10 board), with only one exception: during capturing by a king, if the last piece being captured is also a king, then you have to stop at exactly next field after the captured king. HCheckers implements "hard" version of killer rule, i.e. it applies to all captures by kings, no matter how many pieces were captured.
