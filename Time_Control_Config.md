@@ -28,5 +28,5 @@ The `title` key must be present in each timing variant; it describes timing opti
 Other keys depend on the variant of time control system:
 * For fixed time per game, it is enough to specify `seconds_per_game` key.
 * For Fischer timing, `seconds_per_game` and `seconds_per_move` must be provided.
-* For "N minutes for first M moves and then K moves for the rest of the game", one must specify `initial_moves`, `initial_seconds` and `additional_seconds`.
-* For "N minutes for first M moves, and then K moves for each next L moves", one must specify `initial_moves`, `initial_seconds`, `next_moves` and `additional_seconds`.
+* For "N minutes for first M moves and then K minutes for the rest of the game", one must specify `initial_moves`, `initial_seconds` and `additional_seconds`.
+* For "N minutes for first M moves, and then K minutes for each next L moves", one must specify `initial_moves`, `initial_seconds`, `next_moves` and `additional_seconds`.
